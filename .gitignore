@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+workspace/code/*
+workspace/reports/*
+workspace/phone/*
+workspace/obd/*
+!workspace/README.txt
+!workspace/obd/README.txt
+.DS_Store
